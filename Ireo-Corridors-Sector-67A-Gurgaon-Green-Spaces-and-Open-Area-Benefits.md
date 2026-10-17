@@ -250,7 +250,6 @@
 <p style="text-align: justify;">Projects with extensive green footprints command a higher rental premium and lower vacancy rates compared to high-density developments. As vacant land along Golf Course Extension Road becomes scarcer, large-format green developments like this one become increasingly unique and valuable.</p>
 <h4 style="text-align: justify;">Long-Term Value Projection</h4>
 <p style="text-align: justify;">The strategic position of Sector 67A near major infrastructure developments such as the completed Southern Peripheral Road line and upcoming metro extensions&mdash;ensures sustained demand. Exploring opportunities within the <a href="https://www.ireonewproject.co.in/"><strong>Ireo New Project</strong></a> network offers both end-users and investors a dependable asset backed by top-tier architectural planning and strong market fundamentals.</p>
-<h3 style="text-align: justify;">Key Takeaways</h3>
 <ul style="text-align: justify;">
 <li>
 <p><strong>Vast Open Spaces:</strong> Dedicated green zones cover more than 10 acres of the 37.5-acre complex, creating a low-density environment.</p>
